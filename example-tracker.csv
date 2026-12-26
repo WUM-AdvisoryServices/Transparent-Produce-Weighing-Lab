@@ -1,0 +1,2 @@
+receipt_code,phase,gross_kg,tare_kg,net_kg,deduction_kg,complete,dispute_status,days_to_resolution
+PW-001,pilot,104,4,100,3,yes,resolved,2
